@@ -17,7 +17,7 @@ I build websites for local businesses and run a homelab to learn how software ge
 - **Homelab.** I run self-hosted services to get hands-on with deployment and infrastructure.
 - **SOCIS.** I help organize workshops, hackathons, and events for Guelph’s student computing community.
 
-## Selected projects
+## Selected projects(for now ;D)
 
 | Project | What it does |
 | --- | --- |
