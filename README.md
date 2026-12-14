@@ -12,7 +12,7 @@ I working local businesses and run a homelab learn how software gets deployed an
 
 ## What I’m working on
 
-- **Homelab.** Learning to host and maintain services to get hands-on with deployment and infrastructure. But more importantly be able to host what I want at my discretion.
+- [**Homelab.**](https://royce.codes/) Learning to host and maintain services to get hands-on with deployment and infrastructure. But more importantly be able to host what I want at my discretion.
 
 
 ## Selected projects(for now ;D)
