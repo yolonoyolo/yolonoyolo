@@ -1,28 +1,26 @@
 <h1 align="center">Royce Demanou</h1>
 
-<p align="center"><strong>Computing @ University of Guelph · Math minor · VP Tech @ SOCIS</strong></p>
+<p align="center"><strong>Computer Science @ University of Guelph</strong></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/royce-demanou/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
-  <a href="https://tandemsites.ca"><img src="https://img.shields.io/badge/Tandem%20Solutions-263D36?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Tandem Solutions website"></a>
 </p>
 
-I build websites for local businesses and run a homelab to learn how software gets deployed and operated. I’m interested in cloud infrastructure and how teams deploy and evaluate ML models.
+I working local businesses and run a homelab learn how software gets deployed and operated.
 
 **Currently looking for Summer 2027 software engineering internships.**
 
 ## What I’m working on
 
-- **Tandem Solutions.** I build and ship custom websites for local businesses.
-- **Homelab.** I run self-hosted services to get hands-on with deployment and infrastructure.
-- **SOCIS.** I help organize workshops, hackathons, and events for Guelph’s student computing community.
+- **Homelab.** Learning to host and maintain services to get hands-on with deployment and infrastructure. But more importantly be able to host what I want at my discretion.
+
 
 ## Selected projects(for now ;D)
 
 | Project | What it does |
 | --- | --- |
-| [Imali Platform](https://github.com/yolonoyolo/Imali-Platform) | Team-built Flask web app with server-rendered templates. |
-| [C++ String Processor](https://github.com/yolonoyolo/GroupProject) | Filters and formats text entered by the user. |
+| [Imali Platform](https://github.com/yolonoyolo/Imali-Platform) | Team-built Flask web app with server-rendered templates.(Deprecated or somthing this is pretty old) |
+| [C++ String Processor](https://github.com/yolonoyolo/GroupProject) | Filters and formats text entered by the user. (Another basic project that tought me some C++ syntax but more importantly best practices when it comes to handling user input, and designing defined behaviour  |
 
 ## Tools I’ve used
 
