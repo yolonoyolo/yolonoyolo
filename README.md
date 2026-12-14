@@ -19,8 +19,8 @@ I working local businesses and run a homelab learn how software gets deployed an
 
 | Project | What it does |
 | --- | --- |
-| [Imali Platform](https://github.com/yolonoyolo/Imali-Platform) | Team-built Flask web app with server-rendered templates.(Deprecated or somthing this is pretty old) |
-| [C++ String Processor](https://github.com/yolonoyolo/GroupProject) | Filters and formats text entered by the user. (Another basic project that tought me some C++ syntax but more importantly best practices when it comes to handling user input, and designing defined behaviour  |
+| [Imali Platform](https://github.com/yolonoyolo/Imali-Platform) | Team-built Flask web app with server-rendered templates.(Deprecated or somthing this is pretty old, here's a live link: https://imali.royce.codes/ |
+| [C++ String Processor](https://github.com/yolonoyolo/GroupProject) | Filters and formats text entered by the user. (Another basic project that tought me some C++ syntax but more importantly best practices when it comes to handling user input, and designing defined behaviour)  |
 
 ## Tools I’ve used
 
